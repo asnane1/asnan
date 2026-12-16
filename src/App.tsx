@@ -900,7 +900,7 @@ export default function App() {
                   إضافة إلى السلة
                 </button>
                 <a 
-                  href={`https://wa.me/966575034090?text=${encodeURIComponent(`السلام عليكم، أرغب في الاستفسار عن منتج: ${product.name}`)}`}
+                  href={`https://wa.me/966574879563?text=${encodeURIComponent(`السلام عليكم، أرغب في الاستفسار عن منتج: ${product.name}`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-8 py-5 bg-green-500 hover:bg-green-600 text-white font-black rounded-2xl transition-all flex items-center justify-center gap-3 shadow-xl shadow-green-500/20 hover:-translate-y-1 active:translate-y-0 text-lg"
@@ -1798,7 +1798,7 @@ export default function App() {
       </AnimatePresence>
       {/* Floating WhatsApp Button */}
       <a 
-        href="https://wa.me/966575034090" 
+        href="https://wa.me/966574879563" 
         target="_blank" 
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-50 w-16 h-16 bg-green-500 text-white rounded-full flex items-center justify-center shadow-2xl hover:bg-green-600 hover:scale-110 transition-all group"
